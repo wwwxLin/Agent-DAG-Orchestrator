@@ -1,4 +1,4 @@
-<img width="990" height="912" alt="cd17f8066d4c46e18b005fa42194a009" src="https://github.com/user-attachments/assets/f88ea769-eaa9-4bdf-a9f5-d45d3a65d1a6" /># 🚀 agent-dag-orchestrator
+# 🚀 agent-dag-orchestrator
 
 一个轻量的 Python 动态 DAG 多 Agent 编排框架。
 
@@ -56,7 +56,7 @@ English version: [README.en.md](README.en.md)
 - **ReAct**：每个 LLM Agent 内部可以多轮 Thought / Action / Observation / Answer，默认最多 5 轮。
 - **每轮会抽取记忆**：ReAct 每轮结束后先压缩一份关键记忆，再传给下一轮，避免上下文越塞越长。
 - **工程依赖少**：默认内存存储，前端不用 React/Vite，clone 下来比较容易启动。
-<img width="2200" height="932" alt="10effd0ea2c1ec394034e6f4eb8b4723" src="https://github.com/user-attachments/assets/b47f4a93-9552-4709-ad3c-287372cb1838" />
+<img width="2000" height="900" alt="10effd0ea2c1ec394034e6f4eb8b4723" src="https://github.com/user-attachments/assets/b47f4a93-9552-4709-ad3c-287372cb1838" />
 
 
 ## 🧩 三、核心能力
