@@ -119,7 +119,7 @@ blueprints = design_agents(
 - 节点完成后，后继节点的依赖数减少。
 - 依赖清空的节点立即提交到线程池。
 - 如果出现环或无法推进，会产生 `run_stalled`。
-<img width="2220" height="952" alt="371cfbf0f90c0b542820c7b40f2bdb5b" src="https://github.com/user-attachments/assets/9130595f-5bf7-4cc6-bf4e-1130a3be16c3" />
+<img width="1110" height="452" alt="371cfbf0f90c0b542820c7b40f2bdb5b" src="https://github.com/user-attachments/assets/9130595f-5bf7-4cc6-bf4e-1130a3be16c3" />
 
 ### 3.5 ReAct Agent
 
@@ -184,16 +184,16 @@ flowchart LR
 4. 自动 Agent 草稿编辑
 5. Planner 选择：Mock / OpenAI compatible / DashScope
 6. ReAct 最大轮次设置
-<img width="2200" height="932" alt="10effd0ea2c1ec394034e6f4eb8b4723" src="https://github.com/user-attachments/assets/955de99f-1418-42f9-b62d-98b518d2c45a" />
+<img width="1100" height="462" alt="10effd0ea2c1ec394034e6f4eb8b4723" src="https://github.com/user-attachments/assets/955de99f-1418-42f9-b62d-98b518d2c45a" />
 
 7. DAG 画布
 8. SSE 事件流
 9. Plan JSON
-<img width="990" height="912" alt="cd17f8066d4c46e18b005fa42194a009" src="https://github.com/user-attachments/assets/3d2cb6f7-fb59-4439-b65d-0289c6a47337" />
+<img width="440" height="452" alt="cd17f8066d4c46e18b005fa42194a009" src="https://github.com/user-attachments/assets/3d2cb6f7-fb59-4439-b65d-0289c6a47337" />
 
 10. Agent 输出和 Retry
-<img width="1168" height="1176" alt="ce659e93671818e636c3307264680d51" src="https://github.com/user-attachments/assets/f5e51e61-c849-47ab-b4d3-06ba71d98982" />
-<img width="1224" height="984" alt="489b1921031d4d59d51dedcd5e26c6fc" src="https://github.com/user-attachments/assets/a51d8e8c-6eda-4a67-a22d-fdd61147195f" />
+<img width="568" height="576" alt="ce659e93671818e636c3307264680d51" src="https://github.com/user-attachments/assets/f5e51e61-c849-47ab-b4d3-06ba71d98982" />
+<img width="624" height="484" alt="489b1921031d4d59d51dedcd5e26c6fc" src="https://github.com/user-attachments/assets/a51d8e8c-6eda-4a67-a22d-fdd61147195f" />
 
 ## 🗂️ 五、项目结构
 
