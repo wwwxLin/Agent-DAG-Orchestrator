@@ -1,4 +1,4 @@
-# 🚀 agent-dag-orchestrator
+<img width="990" height="912" alt="cd17f8066d4c46e18b005fa42194a009" src="https://github.com/user-attachments/assets/f88ea769-eaa9-4bdf-a9f5-d45d3a65d1a6" /># 🚀 agent-dag-orchestrator
 
 一个轻量的 Python 动态 DAG 多 Agent 编排框架。
 
@@ -56,6 +56,8 @@ English version: [README.en.md](README.en.md)
 - **ReAct**：每个 LLM Agent 内部可以多轮 Thought / Action / Observation / Answer，默认最多 5 轮。
 - **每轮会抽取记忆**：ReAct 每轮结束后先压缩一份关键记忆，再传给下一轮，避免上下文越塞越长。
 - **工程依赖少**：默认内存存储，前端不用 React/Vite，clone 下来比较容易启动。
+<img width="2200" height="932" alt="10effd0ea2c1ec394034e6f4eb8b4723" src="https://github.com/user-attachments/assets/b47f4a93-9552-4709-ad3c-287372cb1838" />
+
 
 ## 🧩 三、核心能力
 
@@ -77,6 +79,7 @@ from agent_dag_orchestrator import register_agent
 def writer(ctx):
     return "Final answer based on: " + ctx.subtask
 ```
+<img width="2218" height="842" alt="0e1bb61f5cfcbb51003ec292e116e7b8" src="https://github.com/user-attachments/assets/29f3050e-438b-4d62-829e-bd76a3b6e40a" />
 
 ### 3.2 自动生成 Agent
 
@@ -116,6 +119,7 @@ blueprints = design_agents(
 - 节点完成后，后继节点的依赖数减少。
 - 依赖清空的节点立即提交到线程池。
 - 如果出现环或无法推进，会产生 `run_stalled`。
+<img width="2220" height="952" alt="371cfbf0f90c0b542820c7b40f2bdb5b" src="https://github.com/user-attachments/assets/9130595f-5bf7-4cc6-bf4e-1130a3be16c3" />
 
 ### 3.5 ReAct Agent
 
@@ -180,10 +184,16 @@ flowchart LR
 4. 自动 Agent 草稿编辑
 5. Planner 选择：Mock / OpenAI compatible / DashScope
 6. ReAct 最大轮次设置
+<img width="2200" height="932" alt="10effd0ea2c1ec394034e6f4eb8b4723" src="https://github.com/user-attachments/assets/955de99f-1418-42f9-b62d-98b518d2c45a" />
+
 7. DAG 画布
 8. SSE 事件流
 9. Plan JSON
+<img width="990" height="912" alt="cd17f8066d4c46e18b005fa42194a009" src="https://github.com/user-attachments/assets/3d2cb6f7-fb59-4439-b65d-0289c6a47337" />
+
 10. Agent 输出和 Retry
+<img width="1168" height="1176" alt="ce659e93671818e636c3307264680d51" src="https://github.com/user-attachments/assets/f5e51e61-c849-47ab-b4d3-06ba71d98982" />
+<img width="1224" height="984" alt="489b1921031d4d59d51dedcd5e26c6fc" src="https://github.com/user-attachments/assets/a51d8e8c-6eda-4a67-a22d-fdd61147195f" />
 
 ## 🗂️ 五、项目结构
 
